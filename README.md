@@ -28,3 +28,15 @@ Requirement Analysis plays a vital role in project success. It is important beca
 3. **Better Project Planning** – Accurate requirements support realistic timelines, budgeting, and resource allocation.
 
 ---
+
+## Key Activities in Requirement Analysis
+
+Requirement Analysis typically involves the following key activities:
+
+- **Requirement Gathering** – Collecting information from stakeholders through interviews, surveys, or workshops.
+- **Requirement Elicitation** – Drawing out requirements by asking the right questions and engaging stakeholders effectively.
+- **Requirement Documentation** – Writing clear, structured documents that describe the system requirements.
+- **Requirement Analysis and Modeling** – Organizing, refining, and modeling requirements using diagrams and structured methods.
+- **Requirement Validation** – Ensuring the documented requirements meet stakeholder needs and are feasible to implement.
+
+---
