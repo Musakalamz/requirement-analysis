@@ -68,3 +68,33 @@ They focus on qualities such as performance, security, and usability.
 - The system must be available 99.9% of the time.
 
 ---
+
+## Use Case Diagrams
+
+Use Case Diagrams are visual representations of the interactions between **actors** (users or external systems) and the system.
+
+They help:
+
+- Identify the roles interacting with the system.
+- Show the main functionalities of the system.
+- Provide a quick, high-level overview of requirements.
+
+### Example: Booking Management System
+
+Actors:
+
+- Customer
+- Admin
+- Payment Gateway
+
+Use Cases:
+
+- Search for rooms
+- Make a booking
+- Cancel booking
+- Process payment
+- Manage availability
+
+![Use Case Diagram](./alx-booking-uc.png)
+
+---
