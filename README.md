@@ -40,3 +40,31 @@ Requirement Analysis typically involves the following key activities:
 - **Requirement Validation** – Ensuring the documented requirements meet stakeholder needs and are feasible to implement.
 
 ---
+
+## Types of Requirements
+
+Requirements can generally be grouped into two categories:
+
+### Functional Requirements
+
+These describe **what the system should do**.  
+They define features, behaviors, and operations of the software.
+
+**Examples for the Booking Management System:**
+
+- Users can search for available rooms by date and location.
+- Customers can book a room and receive confirmation via email.
+- Admins can update room availability.
+
+### Non-functional Requirements
+
+These describe **how the system should perform**.  
+They focus on qualities such as performance, security, and usability.
+
+**Examples for the Booking Management System:**
+
+- The system should handle up to 10,000 concurrent users.
+- Bookings must be processed in less than 3 seconds.
+- The system must be available 99.9% of the time.
+
+---
