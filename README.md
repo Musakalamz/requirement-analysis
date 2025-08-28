@@ -98,3 +98,24 @@ Use Cases:
 ![Use Case Diagram](./alx-booking-uc.png)
 
 ---
+
+## Acceptance Criteria
+
+**Acceptance Criteria** are specific conditions that a feature must meet to be considered complete and acceptable by stakeholders.
+
+They ensure:
+
+- The development team knows exactly when a feature is “done.”
+- There is a measurable way to verify the functionality.
+- Alignment between business goals and user expectations.
+
+### Example: Checkout Feature in the Booking System
+
+**Acceptance Criteria:**
+
+- The system must allow users to enter payment details securely.
+- Only valid payment methods (credit card, debit card, PayPal) should be accepted.
+- Users should receive a confirmation email after successful payment.
+- If payment fails, the user should be notified and allowed to retry.
+
+---
